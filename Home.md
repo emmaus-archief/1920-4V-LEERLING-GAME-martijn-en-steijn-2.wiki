@@ -25,3 +25,15 @@ Dit is de code om dan een nieuwe vijand te maken.
        return false;
 
        };
+
+var checkSpelerGeraakt = function() {
+    console.log("checkSpelerGeraakt: levens =",levens);
+    for (var i = 0; i < vijandX.length; i++) {
+        if(( abs((spelerX - 30) - vijandX[i]) < 60) && ((spelerY - 15) < vijandY[i]) || (abs(vijandY[i]) > 720)) {
+            levens = levens - 1;
+            vijandX[i] = random(30, 1200);
+            vijandY[i] = random(-10, -500);
+        }
+    }
+  return false;
+};
