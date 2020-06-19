@@ -3,6 +3,7 @@ Stap 1: var checkSpelerGeraakt = function() {
 Dit is de functie die aangeroepen wordt in de drawfunctie onder aan de code.
 
 Stap 2:   for (var i = 0; i < vijandX.length; i++) {
+Met deze loop zorgen we ervor dat alle vijanden getekend worden
 
 Stap 3:       if(( abs((spelerX - 30) - vijandX[i]) < 60) && ((spelerY - 15) < vijandY[i]) || (abs(vijandY[i]) > 720))
 
@@ -25,4 +26,6 @@ Dit is de code om dan een nieuwe vijand te maken.
        return false;
 
        };
+
+
 
