@@ -28,5 +28,9 @@ Dit is de code om dan een nieuwe vijand te maken.
 
        };
 
+Stap 6:
+
+We hebben 3 levens en als die 0 zijn, doordat de speler 3 keer geraakt is of de vijand heeft 3 keer de bodembereikt of een combinatie ga je naar het Game over scherm.
+
 
 
