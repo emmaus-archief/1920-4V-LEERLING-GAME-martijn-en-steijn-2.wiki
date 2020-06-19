@@ -1,4 +1,5 @@
 Stap 1: var checkSpelerGeraakt = function() {
+
 Dit is de functie die aangeroepen wordt in de drawfunctie onder aan de code.
 
 Stap 2:   for (var i = 0; i < vijandX.length; i++) {
@@ -12,10 +13,15 @@ Stap 4:           levens = levens - 1;
 Dit is de code voor een leven eraf.
 
 Stap 5:            vijandX[i] = random(30, 1200);
+                   
                    vijandY[i] = random(-10, -500);
 
 Dit is de code om dan een nieuwe vijand te maken.
+
              }
+
          }
+
        return false;
+
        };
